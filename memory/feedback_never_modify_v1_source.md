@@ -11,7 +11,7 @@ issues with V1, but we have an opportunity to improve it with V2 and note what w
 incrementally different. We're not touching the source code for V1."
 
 **Why:** v1 is the baseline being measured. A modified baseline is not the paper's system, and
-co-authors (Greenberg) own it. The same rule already applies to PaSh ([[pash_work_scheduling]]:
+co-authors (Greenberg) own it. The same rule already applies to PaSh ([[pash_work_scheduling]] (in caruca-naive-llm):
 "don't modify PaSh source").
 
 **How to apply:**
@@ -49,3 +49,5 @@ pipeline to the caruca repo under our new branch. stop using caruca_v2 repo". So
 and the detailed README (`caruca/save_pash_py/README.md`) live in v1's branch and are pushed there; caruca_v2's
 `naive_llm_caruca/v1_pash_py/` is only a pointer. **Why:** the authors review the branch, and Tiran looks for
 the work there. Commits on the branch so far: `5794d373b`, `7c967a983`, `b7da7f8a0`, `5496c6672`.
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

@@ -70,3 +70,5 @@ making every numeric key equal.
 fault, not PaSh. The naive agent's files split the first four correctly in all four runs (merge with
 `sort -m`); PaSh's own files don't split any of the seven. v1's PaSh-grammar files gave 0 wrong outputs in
 382 runs. Records: `naive_llm_caruca/comparisons/2026-11-11_pash_annotations_v1_vs_naive/pash_runs/`.
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

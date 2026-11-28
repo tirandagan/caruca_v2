@@ -72,3 +72,5 @@ files' layouts, so a multi-layout file is scored on its first layout only. The O
 compared every attribute but paired by position and compared the random `identifier`, so they were
 unreliable too. v1's reference and model `convert.py` list `-clip`, `-clip-mask`, `-clip-path`,
 `-flatten` twice; the scorer reports the second copies as "missing" from any file listing them once.
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

@@ -45,3 +45,5 @@ feeding v1 JSON straight to an old PaSh.
 transform.py is not a shortcut: the script fails on v1's current output, and even when it worked,
 `exists` was read as "any of these flags", so the class PaSh picked could differ from the one v1
 meant. Related: [[pash-grep-annotation-current-vs-json]], [[caruca-v1-pipeline-reference]].
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

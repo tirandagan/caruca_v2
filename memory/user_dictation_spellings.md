@@ -13,3 +13,5 @@ for **Caruca** (he corrected it himself on 2026-11-26: "Karuka is spelled with a
 
 **How to apply:** read through the misspelling to the project name, and always write the correct spelling in
 documents, code and replies; never copy the dictated form into a report.
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

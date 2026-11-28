@@ -13,7 +13,7 @@ caruca_v2 has two objectives, not one:
 1. **Near-term:** prove that an LLM-based approach can do Caruca-style specification mining at all, and
    demonstrate efficacy (this is what the Master Idea Document's evaluation criteria and MVP components
    are scoped around right now).
-2. **Longer-term:** the Caruca white paper (arXiv:2510.14279, see [[caruca_v2_project_overview]]) was
+2. **Longer-term:** the Caruca white paper (arXiv:2510.14279, see [[caruca_v2_project_overview]] (in caruca_v2)) was
    rejected from its original submission venue. The plan is to revise and resubmit it incorporating v2's
    findings, with explicit documentation of what was adjusted between v1 and v2 and why.
 
@@ -38,3 +38,5 @@ downstream quality measure ([[pash-work-scheduling]]), pending Greenberg's answe
 **The paper's own reviews are not on file (checked 2026-10-13).** `ai_docs/docs/Caruca v1 submission
 reviews.md` is NSF's review of Greenberg's 2023 *grant proposal*, not of the paper, and Tiran is not
 sure the paper's reviews can be obtained. See [[project-proposal-reviews-vision]].
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

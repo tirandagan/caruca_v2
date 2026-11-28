@@ -130,3 +130,5 @@ find, groff, gunzip, gzip, history, jq, nc, ps, read, readelf, xargs). So v1's c
   `save_pash_py/README.md`); sort main rerun the same day **completed with the fix** (4,729 s tracing, against
   3 h 39 min to the crash on the first attempt — why it was faster is not established; 3,640 lines, 342 cases, commit `4bf74dd9a`). v1 `main` still has the bug — any long
   trace can die this way. Not established: the cause (comma-splitting of arguments is the likely one).
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

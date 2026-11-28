@@ -29,7 +29,7 @@ target. The reviews are context for the vision, not a to-do list.
 **How to apply:**
 - Never frame work as answering these reviewers.
 - When the resubmission comes up, don't cite this file as "the paper's reviews".
-- **Corrected 2026-10-13 by Tiran ([[feedback_pash_is_consumer_not_objective]]):** the immediate
+- **Corrected 2026-10-13 by Tiran ([[feedback_pash_is_consumer_not_objective]] (in caruca_v2)):** the immediate
   goal is the v2 pipeline running end to end with every execution problem diagnosed, producing a
   strong, repeatable, reproducible syntax description. Downstream tools are *tests that the output
   is consumable*, not the goal: PaSh first only because it is already set up, then ShellCheck,
@@ -42,3 +42,5 @@ target. The reviews are context for the vision, not a to-do list.
 
 Related: [[project-dual-objectives]], [[project-greenberg-caruca-purpose]],
 [[caruca-v1-class-combining-rule]].
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

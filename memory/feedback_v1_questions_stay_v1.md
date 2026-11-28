@@ -22,3 +22,5 @@ stated purpose, design, outputs, consumers, and where its own evaluation is thin
 comparisons, proposed experiments, and future framing unless asked. If a v2 point seems genuinely
 relevant, offer it in one line at the end, labelled as v2. Related: [[project-greenberg-caruca-purpose]],
 [[feedback-v1-v2-framing]].
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

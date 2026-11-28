@@ -40,3 +40,5 @@ error: the generated grammar and the reference share the gap, so v1's syntax com
 Before blaming a generated grammar for a disagreement, check whether the reference has the same gap.
 Related: [[caruca-v1-grep-committed-annotation-stale-spec]] (a separate grep defect: the committed
 annotation was built from an older grammar with no pattern argument at all).
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

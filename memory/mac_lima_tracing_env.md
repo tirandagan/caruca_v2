@@ -35,7 +35,7 @@ working from the Mac (the WSL PC still cannot trace — see [[dev-machine-paths]
 - Full operating instructions (macOS/Lima, WSL2, and native-Linux paths):
   `ai_docs/docs/caruca_v1 pipeline instructions.md` in this repo.
 - 2026-10-13: Claude Code CLI 2.1.296 is installed in this VM (guest home, native installer) for the
-  naive Claude Code arm; see [[project_naive_claude_code_arm]].
+  naive Claude Code arm; see [[project_naive_claude_code_arm]] (in caruca-naive-llm).
 
 **2026-10-27:** `binwalk` 2.3.4+dfsg1-5 (with `python3-binwalk`) was apt-installed in the `caruca` VM for
 task 018's tracing, the same package the naive agent's image has.
@@ -57,3 +57,5 @@ along. Consequence seen: a 1,000-page web-search pass "took" 6.2 h instead of ~1
 looked 1.7-4.8x faster under PaSh only because their bash run spanned a 7-minute sleep. **Before trusting
 any timing, check the window:** `pmset -g log | grep -E '^YYYY-MM-DD HH' | grep -E 'Entering Sleep|Wake from|FullWake'`.
 Keep the Mac on AC with the lid open for timed runs.
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

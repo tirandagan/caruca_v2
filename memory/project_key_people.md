@@ -52,3 +52,5 @@ wants a personal touch, or wants to understand his mentorship style/academic lin
 Caruca-specific technical decisions.
 
 **Greenberg also co-authored the OSDI 2022 PaSh-JIT paper** ("Practically correct, Just-in-Time shell script parallelization"; seen in the citation in PaSh's README, 2026-11-24). So the v1-vs-v2 framing rule covers PaSh too: state PaSh's compiler failures plainly, once, as facts about that version; never "PaSh is the largest source of trouble" ([[feedback-greenberg-report-style]]).
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

@@ -25,3 +25,5 @@ against modern DSPy, WSL missing strace/overlayfs) are fine to state when needed
 - don't suppress them. But when writing narrative/evaluative sections (End Goal, Core Problem, summaries
 for advisors), lead with what v2 newly enables rather than dwelling on what v1 lacks. Applies to
 `ai_docs/prep/master_idea.md` and any future planning docs, not just the current step.
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

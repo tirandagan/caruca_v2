@@ -17,8 +17,8 @@ counting, indexing); most of those tasks do not need that.
 counting scripts, HTML edits from a precise brief, README fixes) goes to `--kind agy`; judgment-heavy work
 (vetting causes, design review, writing for Michael) may use a Claude pane, stating why; pass the lowest
 effort that fits. Antigravity gotchas seen 2026-11-24: a "trust folder" prompt needs `enter`; prompts sent while
-an overlay is open do not submit (send `esc`, resend). Related: [[project_pash_suite_comparison]],
-[[project_requesty_llm_billing]].
+an overlay is open do not submit (send `esc`, resend). Related: [[project_pash_suite_comparison]] (in caruca-naive-llm),
+[[project_requesty_llm_billing]] (in caruca-naive-llm).
 
 ## Layout rules (Tiran, 2026-11-26, same day)
 
@@ -30,3 +30,5 @@ an overlay is open do not submit (send `esc`, resend). Related: [[project_pash_s
 
 **Why:** he watches the Herdr window; stray idle panes and unrelated work mixed into one tab make it hard
 to see what is running, and idle agents cost context when re-prompted.
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

@@ -23,3 +23,5 @@ run) reached 120 MB and blocked a push (GitHub's 100 MB hard limit). It is now g
 (1.5 MB); regenerate the .gz before each commit of the records. Two unpushed commits were rewritten to
 carry the .gz (backup of the old history: branch `backup-before-rewrite`, delete after the push).
 Check `git ls-tree -r -l HEAD | awk '$4 > 50000000'` before telling Tiran a commit is pushable.
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

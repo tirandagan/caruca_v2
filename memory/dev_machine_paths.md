@@ -33,3 +33,5 @@ paths on each. **Neither path is stale or wrong** — pick by platform (`darwin`
   - The Mac has the `pash-annotations` 0.2.4 source in the uv cache
     (`~/.cache/uv/archive-v0/*/pash_annotations/`), so PaSh's current annotation classes can be read
     without the `pash` Lima VM.
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

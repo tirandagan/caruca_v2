@@ -52,3 +52,5 @@ right and complete, and who can use it". It also bears on the resubmission ([[pr
 behaviour) for tools that reason about scripts, and treat parallelization as one derived property. When
 grep comes up, lead with the syntax shapes, not splitting. For PaSh's grep annotation facts, see
 [[pash-grep-annotation-current-vs-json]].
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

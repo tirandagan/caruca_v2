@@ -94,3 +94,5 @@ means asking him to decide things. That skill now has an "Asking Tiran questions
 rule inline, so it applies even in a session that never loads this memory. Any other skill that puts
 questions to him should carry the same section. Related: [[feedback-v1-v2-framing]] covers a different
 kind of framing rule (tone toward v1), not this one.
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

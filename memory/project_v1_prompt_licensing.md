@@ -28,3 +28,5 @@ Task 009 removes it.
 
 Related: [[feedback-instrument-defect-vs-tuning]] (adopting v1's prompt is a recorded scope
 decision by Tiran, not tuning).
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

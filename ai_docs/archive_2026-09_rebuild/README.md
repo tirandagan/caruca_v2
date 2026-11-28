@@ -4,10 +4,11 @@
 Caruca's four steps one by one with GPT-4o (the "v2 pipeline": write the syntax description, generate test
 command lines, run and trace them, write the behaviour description) and compared each step with Caruca.
 These documents record that work. Their findings still stand as recorded, and the main ones are listed,
-dated, in [`naive_llm_caruca/latest_findings.md`](../../naive_llm_caruca/latest_findings.md). But this
+dated, in [`naive_llm_caruca/latest_findings.md`](https://github.com/tirandagan/caruca_v2/blob/pre-naive-split/naive_llm_caruca/latest_findings.md). But this
 is no longer the project's focus, and some plans here were overtaken.
 
-**The current work starts at [`naive_llm_caruca/README.md`](../../naive_llm_caruca/README.md).**
+**The current work, the naive-LLM experiment, moved on 28 November 2026 to the private repo
+`tirandagan/caruca-naive-llm`; its last copy here is at tag `pre-naive-split`.**
 
 | File | Was at | What it is |
 |---|---|---|

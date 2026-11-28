@@ -51,3 +51,5 @@ the matcher still reads 5,011 of 5,011 real `sort` lines, 2,343 of them via a be
 read with GNU's rules that file reads 4,179 of 5,010. So the paper-style count cannot see a missing option.
 Task 018 reports the GNU-rules reading (this note's `gnuread.py`) beside v1's count, never instead of it.
 (Merged here 2026-10-27 from a duplicate note, `caruca_v1_oracle_flag_substitution.md`, now deleted.)
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

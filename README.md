@@ -33,6 +33,12 @@ control, and measures all three against each other on six dimensions: correctnes
 coverage, reproducibility, the v1→v2 delta per dimension, and how much hand-encoded logic
 is replaced for equal-or-better output.
 
+**The naive control as actually built and run (a fresh Claude Code session given the problem, two format
+descriptions and four examples; a hundred runs, a 79-command campaign, PaSh executions, reports) lives in
+its own private repository since 28 November 2026: `tirandagan/caruca-naive-llm`.** The `naive-llm` command
+in the table below is something else: the pipeline's single-prompt syntax-spec stage option. This repo's
+last commit that still held the experiment is tagged `pre-naive-split`.
+
 Two properties of the design follow from that goal:
 
 - **v1 is read at runtime, never imported and never copied.** It is a separate, private

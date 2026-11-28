@@ -104,3 +104,5 @@ running it on the Mac (v1 `.venv`, Python 3.12.9). Related: [[project-naive-clau
 - **Not established:** how the paper counted for Fig. 7. Its two `convert` figures (98.72 h at ≤2 flags,
   27,533.2 days at ≤4) imply ~6,700× growth from 2 to 4; v1's current code gives ~61,000×, so the paper's
   projections are not reproduced by these counts.
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

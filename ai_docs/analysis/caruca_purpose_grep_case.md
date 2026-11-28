@@ -202,5 +202,5 @@ are recorded so they are not re-derived or misquoted.
 | 78 of 116 | `memory/caruca_v1_stage1_baseline.md` |
 | BSD and busybox material | v1 `benchmarks/bsd/man/`, `benchmarks/busybox/` |
 | PaSh grep annotation history and current class | v1 `benchmarks/annotations/pash/grep.json`; [`e0_artifact_pinning.md`](e0_artifact_pinning.md) Claim 1; `pash-annotations` 0.2.4 |
-| Only `uniq` of nine | [`../docs/pash_vm_setup.md`](../docs/pash_vm_setup.md) |
+| Only `uniq` of nine | [`../docs/pash_vm_setup.md`](https://github.com/tirandagan/caruca_v2/blob/pre-naive-split/ai_docs/docs/pash_vm_setup.md) |
 | KLEE and FlowDroid models | Public, widely documented |

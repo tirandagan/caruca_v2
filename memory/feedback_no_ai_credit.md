@@ -17,3 +17,5 @@ No further reasoning given — treat it as a firm preference, not just for that 
 itself, and `~/stevens/caruca` / `binpash/caruca` when opening PRs or making commits there), not just the
 one that triggered it. When drafting a commit message or PR body, don't include the co-author trailer or
 generated-with line even if a tool default or template would normally add one.
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

@@ -15,4 +15,6 @@ annotations, so results would not be comparable with the first 8 commands (trace
 VM in seconds; the Mac has 18 cores / 24 GB, so two tracing VMs fit only with the pash VM stopped. Discard any
 output traced under overload. The lane driver is
 `naive_llm_caruca/comparisons/2026-11-24_pash_suite_naive_vs_caruca/caruca_conversion/trace_batch.sh VM LANE GRAMMAR MAX_COUNT CMD...`.
-Related: [[mac_lima_tracing_env]], [[project_pash_suite_comparison]].
+Related: [[mac_lima_tracing_env]], [[project_pash_suite_comparison]] (in caruca-naive-llm).
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

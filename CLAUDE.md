@@ -47,9 +47,11 @@ is the pipeline.** All four v2 stages are built and run live (`src/caruca_v2/`, 
 001-004), the measurement harness is built (`src/caruca_v2/harness/`: `score`, `sweep`, `report`, per-stage
 scorers, task 006), the C0 pilot and the nine-command parity campaigns have been run against real models,
 and the results are written up in `ai_docs/archive_2026-09_rebuild/` (moved there 2026-10-27). Spend so far
-is a few dollars. What has *not* run is the experiment programme's campaigns C1-C6. **Since 2026-10-20 the
-focus is the naive-LLM experiment (`naive_llm_caruca/`, tasks 016-019); start any orientation at
-`naive_llm_caruca/README.md`** (the start page) and `naive_llm_caruca/latest_findings.md`, not at this paragraph.
+is a few dollars. What has *not* run is the experiment programme's campaigns C1-C6. **From 2026-10-20 to
+2026-11-28 the focus was the naive-LLM experiment; on 2026-11-28 it moved to its own private repo (task
+023), see "The naive-LLM experiment lives in its own repo" below. `caruca_v2` is parked: the pipeline and
+harness are complete to the state of 2026-10-13, and the next `caruca_v2` work will be decided after the
+naive-LLM write-up.**
 
 Work is staged into **Tier 0** (Baseline Instrumentation + naive-LLM baseline, plain docs + Evaluation
 Harness's Q2-style comparison + telemetry + variance — no sandbox needed) and **Tier 1** (Secure Sandbox
@@ -72,7 +74,9 @@ systems in scope here, at very different levels of ambition, and the near-term d
    Eiers was explicit: **do not** engineer this to be good — *"we don't want to have Claude try to min-max
    the perfect specification synthesizer... it would be another experiment."* Its whole purpose is to be a
    weak, naive control, so the evaluation can show *how much better* Caruca's engineered pipeline is over
-   an off-the-shelf LLM prompt.
+   an off-the-shelf LLM prompt. The control as built (a fresh Claude Code session given the problem, two
+   format descriptions and four examples) and every one of its runs, scores, PaSh executions and reports
+   live in the private repo `tirandagan/caruca-naive-llm` since 2026-11-28 (next section).
 2. **Agentic Claude Code / Agent-SDK full-pipeline rebuild** (Tiran's original proposal — a **later,
    separate experiment**, not the current deliverable). This would replace every Caruca stage — config
    generation, tracing orchestration, spec derivation, adapters — with agentic LLM reasoning rather than a
@@ -82,6 +86,33 @@ So the comparison to run first is **three-way**: Caruca (baseline) vs. the naive
 truth (`~/stevens/caruca/benchmarks/annotations/`) — not yet Caruca vs. a full agentic rebuild. Telemetry
 (tokens, cost, wall-clock, model ID) needs to be captured for Caruca's existing LLM step and for the
 naive-LLM baseline alike, per the cost/performance dimension above.
+
+## The naive-LLM experiment lives in its own repo
+
+On 2026-11-28 (task 023, `ai_docs/tasks/023_separate_naive_llm_repo.md`) the naive Claude Code arm moved,
+with its git history, to the **private** repo `tirandagan/caruca-naive-llm`, checked out at
+`~/dev/stevens/caruca-naive-llm` on the Mac and `~/stevens/caruca-naive-llm` on the WSL PC. Its start page
+is that repo's `naive_llm_caruca/README.md`. What moved: `naive_llm_caruca/` (runs, the Fig. 7 campaign,
+scoring, the PaSh comparisons, the reports and findings), tasks 016 to 022, `videos/caruca-naive-run-1/`,
+the PaSh VM operating doc and the October PaSh work-division study, the design critiques, and 24 memory
+notes. The last commit holding all of it here is tagged **`pre-naive-split`** (`cddf39f`); a one-file stub
+remains at `naive_llm_caruca/README.md`. Rules that follow:
+
+- **Two things are called "naive".** The `naive-llm` *stage option* of the v2 pipeline
+  (`src/caruca_v2/stages/syntax_spec.py`, the single-prompt syntax-spec control) is pipeline code and
+  stays here. The naive *Claude Code arm* is the moved experiment. Do not conflate them.
+- **The two repos share nothing on disk.** Only v1's checkout, PaSh's clone and the Lima VMs are shared,
+  and they are outside both. Never symlink one repo into the other.
+- **Shared copies.** 30 memory notes (those ending with a "Shared copy" paragraph), `DESIGN.md` and
+  `.impeccable/design.json` exist in both repos. The newer edit wins and is copied to the other;
+  `memory/check_shared.sh` diffs them against `../caruca-naive-llm`.
+- **Cross-repo memory links.** `[[name]] (in caruca-naive-llm)` marks a link to a note that lives only
+  in the naive repo; its notes write `(in caruca_v2)` the other way.
+- **Task numbers.** Both repos hold 016 to 024. The naive repo continues at 025; **the next task number
+  here is 101**, so a number never means two documents.
+- Links from here to moved documents are GitHub permalinks at the tag
+  (`https://github.com/tirandagan/caruca_v2/blob/pre-naive-split/…`): the last public copy, not the
+  living document. The living documents are in the private repo.
 
 ## The paper is part of the codebase
 
@@ -240,14 +271,16 @@ correctness comparison has to separate "better model" from "better method."
 
 - **Task documents**: numbered markdown in `ai_docs/tasks/` (`NNN_snake_case.md`), created by the
   `task-creator` skill from `ai_docs/dev_templates/task_template.md`. Use them for multi-session work.
+  Tasks 016 to 022 moved to the naive repo and 023 to 024 exist in both; **the next number here is 101**
+  (the naive repo continues at 025).
 - **`ai_docs/README.md` is the map of every document in the project** — which folder answers which
   question, what each one is for, and the naming and corrections conventions. Written 2026-09-22 when the
   document set was reorganised. Read it before hunting through folders.
 - `ai_docs/refs/` — reference material (the paper, upstream docs, transcripts) pinned for future sessions.
-- **Where findings live (reorganised 2026-10-27, Tiran's call).** The naive-LLM experiment's documents live
-  with the experiment in `naive_llm_caruca/`: the start page (top of its `README.md`), `observations.md`,
-  `latest_findings.md` (every finding, dated, newest first; add new ones there), the addendum for the
-  co-authors, `syntax_files_vs_v1.md` and `diagrams/`. The September–October rebuild's write-ups (parity
+- **Where findings live (reorganised 2026-10-27, Tiran's call; naive half moved 2026-11-28).** The
+  naive-LLM experiment's documents live with the experiment in `naive_llm_caruca/` **of the private repo
+  `tirandagan/caruca-naive-llm`**: its start page, `observations.md`, `latest_findings.md`, the addendum,
+  `syntax_files_vs_v1.md`, `diagrams/`. The September–October rebuild's write-ups (parity
   study, v2 fidelity, the rebuild's addendum, experiment designs, status reports, v2 operating docs,
   handouts) are in `ai_docs/archive_2026-09_rebuild/`. `ai_docs/analysis/` keeps only background that still
   holds (E0, the `grep`/purpose case, PaSh scheduling) and the console's `findings/` folder. Don't inline
@@ -345,3 +378,7 @@ correctness comparison has to separate "better model" from "better method."
     is for facts that would otherwise be lost between sessions, not a second copy of the codebase. Findings
     that needed cross-file tracing or an experiment to establish are not "trivially derivable"; keep them.
   - If the user explicitly asks you to remember or forget something, do it immediately in that same turn.
+  - **Shared with the naive repo (task 023).** The 30 notes ending with a "Shared copy" paragraph exist in
+    both repos: edit here, then copy to `../caruca-naive-llm/memory/`, and run `memory/check_shared.sh`.
+    A `[[name]] (in caruca-naive-llm)` link points at a note that lives only there; do not try to open it
+    here.

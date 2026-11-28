@@ -19,3 +19,5 @@ level. you are being too verbose".
 - Docs/READMEs: what it is, links, rules as a table, how to rerun. Keep tables he relies on (e.g. the
   "See the output" links table).
 - Plain language still applies ([[feedback-plain-language]]): short is not shorthand.
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

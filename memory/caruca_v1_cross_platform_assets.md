@@ -28,3 +28,5 @@ evidence of what the grammar format cannot express.
 discussing the grammar format's limits, cite the six README removals. Note that `removed/` is a
 different list of 12, so check which one is meant. Related: [[caruca-grep-grammar-single-shape]],
 [[project-greenberg-caruca-purpose]].
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

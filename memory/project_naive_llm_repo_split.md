@@ -67,5 +67,5 @@ reports for the co-authors) have diverged from the pipeline rebuild; Tiran wants
 note must be updated in both repos with the final paths, repo URL and commit hashes, and
 [[dev_machine_paths]] and [[caruca_v2_project_overview]] updated too. Two different things are called
 "naive": the Claude Code arm (moves) and the v2 pipeline's `naive-llm` syntax-spec stage option
-(stays). Don't conflate them when moving files. See [[feedback_single_entry_point]] for why the naive
+(stays). Don't conflate them when moving files. See [[feedback_single_entry_point]] (in caruca-naive-llm) for why the naive
 README is the start page.

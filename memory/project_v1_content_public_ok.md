@@ -41,3 +41,5 @@ redistribute v1:
   (Tiran owns those rights). This memory is broader and covers specs, man pages and traced output.
 
 Related: [[caruca-v2-project-overview]] for what v1 and v2 are and where each lives.
+
+**Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.
