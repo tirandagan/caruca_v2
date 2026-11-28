@@ -27,6 +27,6 @@ repeated-sampling variance check (evaluation dimension 4, also `evaluation_gaps.
 novel, not just good practice.
 
 **How to apply:** when writing evaluation results or advisor-facing summaries, lead with these two as
-"what v2 adds that the original paper never measured," per [[caruca-v2-build-tiering]] (in caruca_v2) — this is a
+"what v2 adds that the original paper never measured," per [[caruca-v2-build-tiering]] — this is a
 stronger case for the resubmission's value than framing v2 as just reproducing existing numbers, and it's
 true regardless of how the naive-LLM baseline's own correctness compares to v1's.

@@ -37,4 +37,4 @@ the two expensive ones are 10 days apart.
 `cached_tokens` to the telemetry — a small change in `llm.py` plus one additive field, which
 turns this from a suspicion into a measurement. Written up with the numbers in
 `ai_docs/analysis/findings/cost-is-not-reproducible-at-identical-tokens.md`. Related:
-[[harness-report-metric-naming]] (in caruca_v2), [[caruca-paper-unmeasured-contributions]] (in caruca_v2).
+[[harness-report-metric-naming]], [[caruca-paper-unmeasured-contributions]].

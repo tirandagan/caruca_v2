@@ -19,12 +19,12 @@ metadata:
    task (015)** — forced JSON output, precise examples, a two-step prompt if needed — until the
    output is controlled. He chose this over the "force the tool call as one new arm" option.
    This is a recorded scope decision: output control, not tuning
-   ([[feedback_instrument_defect_vs_tuning]] (in caruca_v2)). Still banned: command-specific hints, telling
+   ([[feedback_instrument_defect_vs_tuning]]). Still banned: command-specific hints, telling
    the model how many answers to expect.
 5. **Full telemetry on both sides, easy to reach in the console**, is a deliverable (task 014
    §7 and phase 3: forwarder for v1's model call, cached tokens, versions, a Performance screen).
 
-**Decided later the same day (task 014 §8):** five setup variants per path at step 2 — yes, as a second arm; v1's prompt is the starting point and may be improved when the change resolves a named v1 issue ([[feedback_improve_v1_prompt_when_tied_to_issue]] (in caruca_v2)); task 015's limit is $20; free phases started 2026-10-13 with the session assignment and file ownership written in task 014 §8.
+**Decided later the same day (task 014 §8):** five setup variants per path at step 2 — yes, as a second arm; v1's prompt is the starting point and may be improved when the change resolves a named v1 issue ([[feedback_improve_v1_prompt_when_tied_to_issue]]); task 015's limit is $20; free phases started 2026-10-13 with the session assignment and file ownership written in task 014 §8.
 
 **Facts established the same day:**
 - **Task 011's open check 2 is answered from v1's code**: v1's annotator reads the

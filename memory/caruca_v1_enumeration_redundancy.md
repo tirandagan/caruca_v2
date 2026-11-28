@@ -56,4 +56,4 @@ Check that document first.
 **Reproduce:** `caruca generate CMD --max-arity 1 --max-count N | sort | uniq -c | sort -rn`.
 
 Related: [[caruca-v1-pipeline-reference]] for the surrounding pipeline,
-[[harness-report-metric-naming]] (in caruca_v2) for other instrument quirks.
+[[harness-report-metric-naming]] for other instrument quirks.

@@ -41,4 +41,4 @@ the paper records any. The specification lives in `ai_docs/tasks/010_execution_c
 8, §6.2 and §7.
 
 
-Related: [[llm-pipeline-replication]], [[caruca-v1-stage1-baseline]] (in caruca_v2).
+Related: [[llm-pipeline-replication]], [[caruca-v1-stage1-baseline]].

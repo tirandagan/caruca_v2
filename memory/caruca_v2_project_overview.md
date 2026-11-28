@@ -22,7 +22,7 @@ that shorthand, don't just say "the baseline" without also knowing it means v1.
 
 **Goal:** reproduce/replace v1's pipeline behavior using an LLM/agentic approach, then evaluate the two
 systematically (correctness/fidelity, cost/performance via telemetry, coverage, consistency/reproducibility,
-reduction in hand-encoded logic). See [[caruca-v2-baseline-scope]] (in caruca_v2) for the current near-term scoping
+reduction in hand-encoded logic). See [[caruca-v2-baseline-scope]] for the current near-term scoping
 (naive-LLM baseline first, agentic full-pipeline rebuild deferred) and [[project-key-people]] for who's
 involved. Full detail lives in `~/stevens/caruca_v2/CLAUDE.md` — treat that file as authoritative and this
 memory as a quick-recall index into it.

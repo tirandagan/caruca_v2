@@ -21,7 +21,7 @@ that no one hand-encoded. Any dimension-6 claim should be stated against the ~3,
 with the split disclosed.
 
 **Second, related finding:** dimension 6 is largely *unmeasurable* within Tier 0/Tier 1 (see
-[[caruca-v2-build-tiering]] (in caruca_v2)). The naive-LLM baseline substitutes only for v1's syntax-spec step; every
+[[caruca-v2-build-tiering]]). The naive-LLM baseline substitutes only for v1's syntax-spec step; every
 downstream stage is v1's code being *reused*, and the sandbox/tool-augmentation phases *add* hand-written
 logic rather than removing it. The honest in-scope measurement is narrow: how much of `llm.py`'s DSPy
 scaffolding, retry logic, and prompt engineering a single prompt replaces. The broad claim needs the

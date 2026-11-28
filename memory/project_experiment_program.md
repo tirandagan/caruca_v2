@@ -29,7 +29,7 @@ grounded in the implemented v2:
 Part 6 gate status and task 006's phase checkboxes — not re-derive the program. If the run
 matrix has been approved since, the next action is task 006 Phase 6 (C0 pilot).
 
-Related: [[caruca-v2-build-tiering]] (in caruca_v2), [[caruca-v1-eval-tooling-notes]], [[mac-lima-tracing-env]].
+Related: [[caruca-v2-build-tiering]], [[caruca-v1-eval-tooling-notes]], [[mac-lima-tracing-env]].
 
 **E0 update (2026-09-06, same session):** E0 is DONE — findings in
 `ai_docs/analysis/e0_artifact_pinning.md`. Headlines: grep claim reproduces only against

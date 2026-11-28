@@ -20,5 +20,5 @@ task 015), tracked in the task documents, not a click per run.
 - Task 010 §10's acceptance item "one paid live run happens only with Tiran's go-ahead" and the
   "paid-call confirmation" item are superseded for the console UI by this decision. Campaigns
   (many commands × samples) are a different scale and still get their cost line in the task
-  document before they run ([[project_pipeline_fidelity_decisions]] (in caruca_v2)).
+  document before they run ([[project_pipeline_fidelity_decisions]]).
 - Don't reintroduce a confirmation for single runs without asking him.

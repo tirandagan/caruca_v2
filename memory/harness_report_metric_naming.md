@@ -42,4 +42,4 @@ without saying which. Recording per-cell unit counts would fix it.
 which metric the slot actually holds. Before quoting a stage-3 pooled figure, state the
 aggregation. Do not expect `report` to give you anything for stage 4. Related:
 [[feedback-plain-language]] rule 6 (define every rate with its denominator) and
-[[feedback-instrument-defect-vs-tuning]] (in caruca_v2) — fixing these is repair, not tuning.
+[[feedback-instrument-defect-vs-tuning]] — fixing these is repair, not tuning.

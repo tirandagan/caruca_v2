@@ -15,7 +15,7 @@ any issues in executing it.
 
 **Why:** this matches Greenberg's 2026-10-06 statement that v1's objective is the overall syntax
 definition ([[project_greenberg_caruca_purpose]]) and the near-term scope in
-[[caruca_v2_baseline_scope]] (in caruca_v2). Work that measures PaSh speed-ups (the scheduling sweep in
+[[caruca_v2_baseline_scope]]. Work that measures PaSh speed-ups (the scheduling sweep in
 [[pash_work_scheduling]] (in caruca-naive-llm), width × slice tuning) is a side topic, not the deliverable.
 
 **How to apply:**

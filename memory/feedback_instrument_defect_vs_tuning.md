@@ -18,7 +18,7 @@ Tiran drew this line explicitly on 2026-09-14 while debugging `generate` on `gre
 - **Measurement defect — fix it, and say so.** The set-diff charged one convention difference
   (`--color=always` vs `--color always`) to recall *and* precision simultaneously. Fixed by
   normalizing to an argument vector, with the literal figures still reported alongside.
-- **Tuning — excluded**, per [[caruca-v2-baseline-scope]] (in caruca_v2). Iteratively reshaping a prompt to
+- **Tuning — excluded**, per [[caruca-v2-baseline-scope]]. Iteratively reshaping a prompt to
   raise a score against v1. Also excluded: telling the model how many items to expect (that
   leaks v1's answer) and widening a normalizer until differences disappear.
 - **Deliberate scope change — allowed, but it is Tiran's call and must be recorded as such.**

@@ -28,7 +28,7 @@ and 1 respectively. Worst offenders: `stty` (34 spurious), `iconv` (14 diffs), `
 `od` (6).
 
 **Candidate explanations, none yet confirmed — a question for Greenberg, like E0's `ps`/`cp`
-claims** (see [[caruca-v2-project-overview]] (in caruca_v2) and `ai_docs/analysis/e0_artifact_pinning.md`):
+claims** (see [[caruca-v2-project-overview]] and `ai_docs/analysis/e0_artifact_pinning.md`):
 1. The committed `llm-dsl-generation/` set is *a* run, not necessarily the run the paper
    reported. Most likely.
 2. Ground truth was revised afterwards — but only 2 `syntax_specs/` commits postdate it

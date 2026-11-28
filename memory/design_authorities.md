@@ -32,5 +32,5 @@ Two files govern any design or UI work in this repo. Read both before designing;
 the design system the PDFs and decks already ship.
 
 **How to apply:** for new UI or a redesign, load `PRODUCT.md` and the `caruca-design` skill, then use
-`impeccable`'s new-work flow to establish the surface. See [[component-functionality-spec]] (in caruca_v2) for the Eval
+`impeccable`'s new-work flow to establish the surface. See [[component-functionality-spec]] for the Eval
 Console's already-settled shape and [[feedback-handout-workflow]] for how documents ship to advisors.
