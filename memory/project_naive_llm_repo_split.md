@@ -25,7 +25,7 @@ scorer imports, new repo continues task numbering at 025 and caruca_v2 restarts 
 converter's page-break marker, created 2026-11-24 while the plan was written; it is copied like 023),
 leave a stub README in caruca_v2, invite nobody to the private repo yet, tag caruca_v2
 `pre-naive-split` first.
-**Status: plan only; nothing moved as of 2026-11-24.** Must wait for the Koala PaSh run and its Herdr
+**Status: plan only; nothing moved as of 2026-11-28.** Must wait for the Koala PaSh run and its Herdr
 panes to finish (their cwd is caruca_v2).
 
 **Facts established while planning (read from source, 2026-11-24):**
@@ -47,6 +47,15 @@ panes to finish (their cwd is caruca_v2).
   `(in caruca-naive-llm)`); `run_koala.py` and `pash_annotations_latest/refresh.py` also walk up to the
   repo root; the `pash` VM holds four files with the old path incl. the live launcher `~/t024/full/step4.sh`;
   eight comparison scripts hard-code v1's Mac path on `sys.path` (unaffected by the move).
+- 2026-11-28 re-check (task 023 section 15), after the PaSh Benchmark agent's commits `784aa68`…`fc8af8a`:
+  the Koala run folder is now `comparisons/2026-11-24_pash_suite_naive_vs_caruca/`; its tracked
+  `full_run_caruca_all/batch.sh` and `full_run_large/batch.sh` hard-code the absolute caruca_v2 path (rewrite
+  at the move, the one new breaker); eleven scripts walk up to the repo root (two runners and two figure
+  scripts added; the figure scripts and the report need `scripts/md-to-pdf/fonts/academic/`, 7 MB, used by
+  nothing else); 24 memory notes move, 30 are copied, 29 stay; the `pash` VM holds ten files naming the
+  Mac path (five launchers, two of them already stale since the rename); a `caruca2` VM exists (clone of
+  `caruca`, stopped, unsearched); the 233 MB `occurrences.jsonl` is gone (its `.gz` files are 12-68 KB);
+  untracked logs under the naive folder are 721 MB; tracked naive content 226 MB; `main` is pushed.
 - The Koala run's `full_run/occurrences.jsonl` (233 MB) is git-ignored since 2026-11-24 and tracked only
   as `.gz`; branch `backup-before-rewrite` holds the pre-rewrite history with the large blob and must be
   deleted before any clone that `git filter-repo` will process.
