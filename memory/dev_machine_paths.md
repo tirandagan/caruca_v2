@@ -12,7 +12,9 @@ paths on each. **Neither path is stale or wrong** — pick by platform (`darwin`
 | What | PC (Windows/WSL) | Mac (darwin) |
 |---|---|---|
 | v1 (baseline) repo root | `~/stevens/caruca` | `/Users/tirandagan/dev/stevens/caruca` |
-| v2 (this repo) | not recorded yet | `/Users/tirandagan/dev/stevens/caruca_v2` |
+| v2 (`caruca_v2`, public) | `~/stevens/caruca_v2` | `/Users/tirandagan/dev/stevens/caruca_v2` |
+| naive-LLM experiment (`caruca-naive-llm`, private; split out 2026-11-28, task 023) | `~/stevens/caruca-naive-llm` (clone pending on the PC) | `/Users/tirandagan/dev/stevens/caruca-naive-llm` |
+| PaSh clone | not recorded | `/Users/tirandagan/dev/stevens/pash` |
 
 - `caruca_v2`'s CLAUDE.md writes all v1 paths as `~/stevens/...` — that is the WSL PC's
   perspective. On the Mac, substitute `~/dev/stevens/...`.

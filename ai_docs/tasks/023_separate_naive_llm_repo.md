@@ -24,7 +24,13 @@ when copying or adapting this file. See `LICENSE-TEMPLATES.md` for the full term
 
 # Task 023: Move the naive-LLM experiment out of `caruca_v2` into its own folder and private repo
 
-> **Status (2026-11-24):** **plan only, nothing moved yet.** Revised the same day after a second pass
+> **Status: EXECUTED 2026-11-28** (steps 1 to 10, 12 and 13; step 11, the WSL clone, is done on the PC).
+> `caruca_v2` is tagged `pre-naive-split` at `cddf39f`; its removal commit is `ac8f431` on `main`. The new
+> private repo `tirandagan/caruca-naive-llm` is checked out at **`~/dev/stevens/caruca-naive-llm`** (Tiran
+> changed the folder name during execution) with the extracted history. Section 13 records what was done
+> and the eleven points where execution differed from the plan. The paragraphs below are the plan as it
+> stood before execution.
+> **Plan status (2026-11-24):** plan only, nothing moved yet. Revised the same day after a second pass
 > for dependencies and risks (sections 6 to 9 are new; the decisions in section 12 grew from 7 to 12).
 > Updated again the same afternoon for four things that changed in the repo while the plan was being
 > written: task 024 now exists in `caruca_v2` (decision 9 default moved to 025); the Koala run's
@@ -715,7 +721,33 @@ behind.
 
 ## 13. What was done, and where it differs from the plan
 
-*(empty until the move is carried out)*
+Executed 2026-11-28, 08:15 to 08:50, by one Claude Code session after Tiran's "go" with all twelve
+defaults. Hashes: `caruca_v2` tag `pre-naive-split` = `cddf39f` (the last commit with the naive files),
+removal commit `ac8f431` (main, pushed); new repo `tirandagan/caruca-naive-llm`: extraction head
+`6f83a2c` (82 of 117 commits survived, 4,866 files, 109 MB pack, no blob over 50 MB), then `a1c0955`
+(step 5 additions), `c9708bf` (root README, CLAUDE.md, permalinks), `d8b3d9c` and `003912f` (shared copies
+made identical), `ccc4660` (the `analyses_and_reports/` folder), and the records commit after this one.
+
+| Step | Done | Differs from the plan |
+|---|---|---|
+| 1 Handshake | Both peer sessions confirmed by message: clean tree at `cddf39f`, nothing pending; the PaSh Benchmark session stopped its watcher loop and had stopped every VM. Backup branch deleted, blob check clean, tag pushed | Four Claude Code sessions, the Herdr server and three VS Code helpers still had `caruca_v2` as working directory; they were idle, so the move proceeded (nothing is moved under them: the new repo is a clone, and the removal is a commit) |
+| 2 Private repo | `gh repo create tirandagan/caruca-naive-llm --private`, with a description | None |
+| 3 Extraction | `git clone --no-local --single-branch --branch main`, `git filter-repo --paths-from-file` with 81 paths | **The copied items were extracted with history too** (skills, converter, `package.json`, task template, `DESIGN.md`, `design.json`, licence, `.gitignore`, `.env.example`, `MEMORY.md`, the 30 shared notes), so the new repo's `ls` shows more than the four folders the plan's check names, and `git blame` works on them |
+| 4 Untracked files | 498 log files, 721 MB, by `rsync`; the videos' `~/Documents` symlink; the Excalidraw skill's `uv.lock` | Nothing regenerated: the 233 MB `occurrences.jsonl` no longer existed. Two "only in caruca_v2" folders were empty |
+| 5 Additions | Vendored `caruca_v2_vendored/` (five files, headers name `cddf39f`), `score_t018.py` imports edited; `pyproject.toml` + `uv sync`; `.env` copied; `settings.local.json` trimmed 37 → 32 entries; licence paragraph; trimmed `.gitignore`; new `.env.example`; 30 shared notes with the "Shared copy" paragraph; `memory/check_shared.sh`; `DESIGN.md` note; `MEMORY.md` 83 → 54 lines; root `README.md`; `CLAUDE.md`; node modules and the Excalidraw environment rebuilt | **The root README is a full front page** (genesis, what the naive LLM does, layout, results, machine setup, the six skills, provenance), at Tiran's request, not five lines. **Formal `[[links]]` only** got the suffix: 3 in the new repo, 7 in `caruca_v2`; the larger counts in section 9 included prose mentions of `name.md`, which were left alone. **Shared copies are byte-identical**: a shared note carries `(in caruca_v2)` and `(in caruca-naive-llm)` suffixes on both sides, and `check_shared.sh` now covers 33 files. **Tiran's auto-commit tooling committed the step 5 work** (`a1c0955`, its own message) and pushed it before step 10 |
+| 6 VM paths | `pash`: five scripts re-pointed (`rerun/batch.sh`, `rerun/chain.sh`, `large/batch.sh`, `check1.py`, `full/check1_full.py`, each with a `.pre-split.bak`), `step4.sh` and `redo_ws.sh` marked RECORD ONLY, `PATH_NOTE.txt` beside the two manifests; `caruca` and `caruca2` homes searched: nothing. All four VMs stopped again | The VMs had to be started for this (they were all stopped); each was stopped after |
+| 7 Scripts run | 13 of 14 checks pass: `score_t018.py --table` (vendored imports), `make_figures.py`, `excalidraw_fill.py`, `refresh.py --dry-run`, the three `run_koala*.py --help`, `make_figures_interim.py` (fonts four levels up), the converter, the report's `build.ts`, `new_run_vm.sh`'s usage path, the task template present and the next number 025 | `quality.py --table` fails in **both** repos (it reads `quality/results/summary.md`, which does not exist); pre-existing, not caused by the move. Outputs the tests rewrote (report.pdf, the Fig. 7 figures) were restored by name |
+| 8 Links | 50 links in 3 files rewritten to `blob/cddf39f…` permalinks (25 targets, each verified to exist at that commit); 4 absolute paths rewritten (README line 951, the 2026-10-26 README, the two tracked launchers, plus two `$HOME/dev/stevens/caruca_v2` lines) | 1,015 relative links were already broken before the split (run prompts naming VM-side paths); left as they were |
+| 9 Removal | Branch `split-naive-llm`: 4,533 deletions, 43 edits, stub + `check_shared.sh` added, `.impeccable/questions` (an empty log) removed; pointer paragraphs in `CLAUDE.md` (new section "The naive-LLM experiment lives in its own repo"), `README.md`, `ai_docs/README.md`, `ai_docs/analysis/README.md`, the archive README; 8 links in 4 files rewritten to the tag; `.gitignore` lost the video and naive rules; `caruca_v2` tests 293 passed; the console's tests 220 passed, **10 failed**; `git grep naive_llm_caruca` returns pointer text only | The 10 console failures are in tests that run v1 inside the Lima VM and read v1's `--help`; no console file changed in the split (`git diff cddf39f..HEAD -- console` is empty), so they are pre-existing |
+| 10 Push | New repo pushed (first push by the auto-commit tooling, then `c9708bf` onward); `caruca_v2` `main` fast-forwarded to `ac8f431` and pushed; branch deleted | None |
+| 11 WSL | Not done from the Mac | To do on the PC: `git clone https://github.com/tirandagan/caruca-naive-llm ~/stevens/caruca-naive-llm`, then `git pull` in `~/stevens/caruca_v2` |
+| 12 Outside | Email to Greenberg and Eiers drafted for Tiran; YouTube description text drafted | **Decision 11 changed**: Tiran is adding both as collaborators himself |
+| 13 Records | This section; `memory/project_naive_llm_repo_split.md` rewritten (both repos); `dev_machine_paths.md` rows (both); `caruca_v2_project_overview.md`; both `MEMORY.md` indexes | None |
+
+Decisions that changed during execution: **2** (folder `caruca-naive-llm`, not `naive_llm`), **11** (invite
+Greenberg and Eiers). Added after the plan, at Tiran's request the same morning: a top-level
+`analyses_and_reports/` folder in the new repo (dated copies of every finished PDF made by `publish.sh`,
+a catalogue newest first marking current and superseded, the latest report linked from the root README).
 
 ## 14. Re-check of 2026-11-25: is the detachment clean?
 

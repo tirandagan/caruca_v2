@@ -13,7 +13,12 @@ that shorthand, don't just say "the baseline" without also knowing it means v1.
 
 - **v1**: `~/stevens/caruca/` (git root; remote `binpash/caruca`, commit `d80324073` as of Aug 2026).
   Private, unlicensed, org-fork-restricted — never copy its source into a public location or personal fork.
-- **v2**: `~/stevens/caruca_v2/`, pushed to `github.com/tirandagan/caruca_v2` (private repo Tiran owns).
+- **v2**: `~/stevens/caruca_v2/`, pushed to `github.com/tirandagan/caruca_v2` (Tiran's repo; **public** since 2026-09-23, see [[project_v1_content_public_ok]]).
+- **The naive-LLM experiment** (the naive Claude Code arm, tasks 016-022, its runs, PaSh comparisons and
+  reports) lived in `caruca_v2/naive_llm_caruca/` from 2026-10-13 and **moved on 2026-11-28 to the private
+  repo `tirandagan/caruca-naive-llm`** (`~/dev/stevens/caruca-naive-llm` on the Mac); last copy here at tag
+  `pre-naive-split`. See [[project_naive_llm_repo_split]]. `caruca_v2` is parked at its 2026-10-13 pipeline
+  state until the naive write-up is done.
 
 **Goal:** reproduce/replace v1's pipeline behavior using an LLM/agentic approach, then evaluate the two
 systematically (correctness/fidelity, cost/performance via telemetry, coverage, consistency/reproducibility,
