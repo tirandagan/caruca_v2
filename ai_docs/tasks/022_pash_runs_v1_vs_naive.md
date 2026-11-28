@@ -30,6 +30,9 @@ when copying or adapting this file. See `LICENSE-TEMPLATES.md` for the full term
 > Faults found in PaSh itself are listed for review in `pash_bugs_for_review.md` in the same folder;
 > nothing has been sent upstream (Tiran, 2026-11-19: annotate first, then discuss). What was done
 > differently from the plan below is in **section 12**. Sections 1-11 are the plan as written.
+> **Follow-on (2026-11-24 to 11-28):** the whole-script comparison (part B) grew into a run of PaSh's whole benchmark
+> suite (86 Koala scripts) with the naive LLM's, Caruca's and PaSh's own files, a rerun with Caruca's files for 53
+> commands, and a larger-input run; report Draft 2.5. Progress and pointers: **section 13**.
 > **Created:** 2026-11-19 · **Owner:** Tiran Dagan
 > **Tiran's direction, 2026-11-19:** create a task to run PaSh against the two generated sets of
 > annotations (the ones from the now fixed Caruca and the ones from the naive LLM), compare their
@@ -304,3 +307,51 @@ exception itself is only in the debug log. The runs here sent PaSh's messages to
 
 Today's silent fallback (section 2) has its cause: `head -5`. PaSh's parser reads `-5` as a file name,
 so `head` has no standard input for the pipe. `head -n 5` splits.
+
+## 13. Follow-on: PaSh's whole benchmark suite (2026-11-24 to 11-28)
+
+Folder: `naive_llm_caruca/comparisons/2026-11-24_pash_suite_naive_vs_caruca/` (moved from
+`naive_llm_caruca/runs/2026-11-24_pash_koala_naive_vs_pash/` on 2026-11-26). Start at `report/report.pdf` and
+`report/README.md`. Memory: `project_pash_suite_comparison.md`.
+
+**Done**
+1. **Main run (2026-11-24/25), `full_run/`:** 86 Koala scripts (the published OSDI'22 suite's successors), small inputs,
+   bash, PaSh's own files, the naive LLM's (plus its second sed file), Caruca's 8 commands (both grammars), a noise copy;
+   three timed repeats. Independent check: `orchestration/review_checker_full.md` (10 of 11 pass).
+2. **Caruca at full reach (2026-11-26/27), `full_run_caruca_all/`:** after task 020's extension (53 small, 22 main
+   grammars) and a converter fix, a second session with bash, PaSh's own, Caruca's two sets and a noise copy. Caruca's
+   files make PaSh print wrong output in 9 of 86 scripts (small grammars; 10 with main grammars, 11 different, 8 shared);
+   verified case by case in `full_run_caruca_all/wrong_outputs_verified.md` (9 of 11 from Caruca keeping the most
+   parallelizable label when its traces disagree, incl. a `sed` grammar typo; 2 from `uniq` test inputs). Four wrong
+   outputs regenerated for side-by-side diffs (`wrong_output_examples/`).
+3. **Per-command comparison against PaSh's own files** (`per_command.py`/`.md`, `full_run_caruca_all/per_command_caruca-*.md`):
+   on the 18 commands both cover, the naive LLM's files split 192 of 484 uses, PaSh's own 126, Caruca 116.
+4. **Start-up overhead model** (`overhead_adjusted.py`/`.md`): about 0.11 s per script plus about 6 ms per compiled part.
+5. **Larger-input run (2026-11-27), `full_run_large/`,** planned before running (`orchestration/plan_large_inputs.md`):
+   43 scripts whose split decisions differ, inputs scaled 10 to 30 times. PaSh's own files 1.30 times bash's speed,
+   naive LLM 0.97, Caruca 0.85; naive LLM never wrong (43 of 43), Caruca wrong in 10. The naive LLM beats PaSh's own on
+   Unix50 12, 14, 16 but is slower elsewhere: it lacks PaSh-specific cost knowledge (splits a plain `cat`; its `tr` file
+   offers only consecutive pieces).
+6. **Report for Greenberg, Draft 2.5 (20 pages, ACM style):** hand-built (`report/build.ts`), live links and bookmarks,
+   one Caruca column (small grammars, as its paper ran it), every finding cross-referenced; impeccable critiques in
+   `orchestration/critique_*.md` and `.impeccable/critique/`.
+7. **Committed and pushed** (by Tiran's tooling, `784aa68` to `fc8af8a`); Caruca's conversions pushed separately (`be33389a5`).
+
+**Headline (small inputs, 86 scripts)**
+
+| | PaSh's own | Naive LLM | Caruca (small grammars) |
+|---|---|---|---|
+| Output same as bash | 86 of 86 | 86 of 86 | 77 of 86 |
+| Scripts with a part split | 41 | 43 | 29 |
+| Compiler stops (parts, of 177) | 4 | 4 | 11 |
+| Time against PaSh's own files | 1.00 | 1.15 | 1.09 |
+
+**Open**
+- Greenberg has not seen Draft 2.5.
+- Not tested: whether giving the naive LLM PaSh-specific cost knowledge (e.g. "do not split a plain `cat`") closes the
+  speed gap; that would be a labelled prompt variant, not the naive baseline.
+- The `tr` recipe as the cause of the naive LLM's slow scripts is observed, not isolated (a run with only that file
+  swapped would test it).
+- PaSh issue #796 (operand quoting) filed; the earlier list in `pash_bugs_for_review.md` still waits on Tiran.
+- The repo split (task 023) moves this folder; its plan already carries the new paths.
+

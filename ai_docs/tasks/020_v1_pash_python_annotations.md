@@ -35,6 +35,10 @@ when copying or adapting this file. See `LICENSE-TEMPLATES.md` for the full term
 > README are in v1's branch `pash-python-annotations` (`caruca/save_pash_py/`, layout
 > `<cmd>/<grammar>_grammar/trace_<n>/`; script `caruca/run_pash_py.sh`), **not in caruca_v2**. The output
 > paths in section 7 below that point into `naive_llm_caruca/v1_pash_py/` are superseded by that.
+> **Progress (2026-11-26/27):** conversion extended from 8 to **53 of 54 PaSh grammars** (all but `gzip`, whose
+> grammar file defines `gunzip_syntax_spec`) and **22 main grammars** at `--max-count 2`; the writer's `_comment()`
+> fixed (newlines and tabs in traced examples broke 3 files); committed and pushed to `binpash/caruca` branch
+> `pash-python-annotations` as `be33389a5` at Tiran's request. Used by the PaSh suite comparison. Record: **section 11**.
 > **Comparison moved (2026-11-11):** the comparison plan in sections 5-8 is superseded by **task 021**
 > (`021_pash_annotations_v1_vs_naive_comparison.md`), which keeps its rules and adds real PaSh runs.
 > This task keeps the writer and its own checks (steps 3-4, the writer checks in section 8).
@@ -614,3 +618,24 @@ end-to-end `cut` run, and the comparison (section 5).
   first.
 - **Communication.** Tiran wants short replies and concise documents: answer first, links, detail only
   when it changes what he does next (`memory/feedback_be_brief.md`).
+
+## 11. Extension to all commands (2026-11-26/27)
+
+Tiran asked for as many of Caruca's commands as possible, because 8 commands did not tell the story in the PaSh
+suite comparison (`naive_llm_caruca/comparisons/2026-11-24_pash_suite_naive_vs_caruca/`).
+
+- **Converted:** 45 more PaSh grammars at `--max-count 4` (53 of 54 in all; `gzip` cannot load), and 19 more main
+  grammars at `--max-count 2` (22 in all: `awk tr col rev echo paste mktemp fmt head cat wc tail seq mkfifo split iconv
+  uniq sed grep` plus `cut rm sort` from 2026-11-11). Not done: main grammars of `comm join cp diff` (2 to 271 million
+  traced runs at `--max-count 2`) and `ls` (ran out of memory; only used outside compiled parts).
+- **How:** `run_pash_py.sh` driven per command by `trace_batch.sh` (caruca_v2, comparison folder, `caruca_conversion/`),
+  one lane per 8-vCPU VM (`caruca` and a clone `caruca2`). Five lanes in one VM were tried first and stopped: the tracer
+  gives each traced run 2 s (`tracer/tracer.py`), so an overloaded VM turns good runs into failures. `grep`'s main
+  grammar needed 16 GB (the tracer holds every trace in memory). Per-command log, seconds, traced runs and timeouts:
+  `caruca_conversion/README.md`.
+- **Writer fix:** `annotator/pash_py.py` `_comment()` copied a traced example with a literal newline/tab into a
+  comment; `paste` (both grammars) and `awk` (main) did not compile and stopped PaSh's compiler server at start-up.
+  The example is now escaped and the three files were regenerated from their traces (logic unchanged; 14 tests pass).
+- **Reproducibility:** `rev` retraced on an idle VM gave the same 67 timed-out runs and identical files.
+- **Pushed:** `binpash/caruca` `pash-python-annotations` `be33389a5` (522 files), `save_pash_py/README.md` lists all 75.
+
