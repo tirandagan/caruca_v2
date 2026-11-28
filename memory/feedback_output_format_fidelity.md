@@ -29,6 +29,6 @@ side should see the same document with different contents, not two formats.
    The deviation ledger (`v2_fidelity_to_v1.md`) records this as alignment.
 4. Only then compare precision. "Identical or improved" is the bar; a prompt change not tied to
    a named format difference or v1 issue is still tuning and is not made
-   ([[feedback_improve_v1_prompt_when_tied_to_issue]]).
+   ([[feedback_improve_v1_prompt_when_tied_to_issue]] (in caruca_v2)).
 - Step 2's gap found 2026-10-13 on `cat`: v2 173 entries vs v1 35 (the flag-limit rule, task
   011 §3) and the three missing bookkeeping fields above.

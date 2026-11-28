@@ -12,7 +12,7 @@ Tiran Dagan (the user) is a PhD student leading `caruca_v2`. He has two PhD advi
 is connected to Caruca:
 
 - **Prof. Michael Greenberg** (mgreenbe@stevens.edu) — PhD advisor AND the PI/advisor for Caruca itself
-  (he's also a co-author on the Caruca white paper, see [[caruca-v2-project-overview]]). Primary point
+  (he's also a co-author on the Caruca white paper, see [[caruca-v2-project-overview]] (in caruca_v2)). Primary point
   of contact for anything Caruca-specific.
 - **Prof. William Eiers** (weiers@stevens.edu) — a second PhD advisor to Tiran, but has **no involvement
   in Caruca**. Don't assume he needs to be looped in on Caruca-specific decisions or correspondence.
@@ -26,7 +26,7 @@ is connected to Caruca:
   `ai_docs/refs/eiers_dissertation.pdf`, originally from
   `/mnt/d/Dropbox/03 Academic/Stevens/06 Readings/William Eiers/Quantitative_Access_Control_Po.pdf` on the
   Dropbox D: drive). This explains why his Aug 2026 guidance on caruca_v2 scope (see
-  [[caruca-v2-baseline-scope]]) reads as an outside-domain steer toward rigor/scoping rather than
+  [[caruca-v2-baseline-scope]] (in caruca_v2)) reads as an outside-domain steer toward rigor/scoping rather than
   shell-spec-mining expertise.
 
 **Why this matters:** don't conflate "Tiran's advisor" with "Caruca stakeholder" — only Greenberg is both.
@@ -51,6 +51,6 @@ and CV — the front matter of the thesis PDF above; UCSB, Sept 2023):
 wants a personal touch, or wants to understand his mentorship style/academic lineage. Not relevant to
 Caruca-specific technical decisions.
 
-**Greenberg also co-authored the OSDI 2022 PaSh-JIT paper** ("Practically correct, Just-in-Time shell script parallelization"; seen in the citation in PaSh's README, 2026-11-24). So the v1-vs-v2 framing rule covers PaSh too: state PaSh's compiler failures plainly, once, as facts about that version; never "PaSh is the largest source of trouble" ([[feedback-greenberg-report-style]]).
+**Greenberg also co-authored the OSDI 2022 PaSh-JIT paper** ("Practically correct, Just-in-Time shell script parallelization"; seen in the citation in PaSh's README, 2026-11-24). So the v1-vs-v2 framing rule covers PaSh too: state PaSh's compiler failures plainly, once, as facts about that version; never "PaSh is the largest source of trouble" ([[feedback-greenberg-report-style]] (in caruca-naive-llm)).
 
 **Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

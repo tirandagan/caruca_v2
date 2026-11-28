@@ -29,6 +29,6 @@ hand-written annotation against the binary.
 
 **How to apply:** always say which generation is meant. "PaSh's grep annotation" with no qualifier
 means the current Python class. Related: [[project-greenberg-caruca-purpose]],
-[[project-pash-downstream-study]], [[caruca-grep-grammar-single-shape]].
+[[project-pash-downstream-study]] (in caruca_v2), [[caruca-grep-grammar-single-shape]].
 
 **Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

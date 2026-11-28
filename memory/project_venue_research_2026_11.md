@@ -33,4 +33,4 @@ submission.
 (pdftotext, including figure text); 39 references ≈ 1.5 pp.
 
 **Open:** the original rejecting venue and its reviews are still unknown; ask Greenberg. Related:
-[[project-dual-objectives]], [[project-pash-suite-comparison]].
+[[project-dual-objectives]], [[project-pash-suite-comparison]] (in caruca-naive-llm).

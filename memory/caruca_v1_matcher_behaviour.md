@@ -9,7 +9,7 @@ Established 2026-10-26 by reading v1 `d80324073` (`oracle.py`, `ir/syntax.py` `c
 replaying the matcher on `eval/user-scripts/invocations.txt`. Scripts/results:
 `naive_llm_caruca/comparisons/2026-10-26_syntax_files_vs_v1/`; write-up
 `naive_llm_caruca/syntax_files_vs_v1.md`. Related: [[caruca-v1-eval-tooling-notes]],
-[[caruca-v1-value-generation]], [[project-naive-claude-code-arm]].
+[[caruca-v1-value-generation]], [[project-naive-claude-code-arm]] (in caruca-naive-llm).
 
 **Behaviours (code-read, then seen in runs):**
 1. A value-taking node **without** `flag_followed_by_equals` matches *any* word as its spelling

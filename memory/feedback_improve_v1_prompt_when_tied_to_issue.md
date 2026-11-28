@@ -21,5 +21,5 @@ those is an improvement over v1 that the comparison should show, not hide.
 - A change with no named v1 issue behind it is still tuning (task 011 kind E) and is not made.
 - Keep the unchanged-v1-prompt arm measured beside the improved one, so the effect of each
   change is a number. The naive paraphrase (task 001) stays as the control.
-- This complements, not replaces, [[feedback_instrument_defect_vs_tuning]] and
+- This complements, not replaces, [[feedback_instrument_defect_vs_tuning]] (in caruca_v2) and
   [[feedback_never_modify_v1_source]]: v1 itself is never edited; v2's copy of its prompt is.

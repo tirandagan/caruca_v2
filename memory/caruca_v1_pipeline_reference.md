@@ -23,7 +23,7 @@ inferred from the paper or CLAUDE.md). Saves re-deriving the pipeline map in fut
 
 Entry point: `caruca = "caruca:main"` (pyproject) → **argparse** subparsers in `cli/__init__.py`.
 ~3,470 lines of hand-written Python + ~3,130 lines of committed specs (see
-[[caruca-v1-loc-baseline]]). **Only phase 1 uses an LLM** — everything downstream is hand-coded.
+[[caruca-v1-loc-baseline]] (in caruca_v2)). **Only phase 1 uses an LLM** — everything downstream is hand-coded.
 
 | # | Phase | What it does | Modules (`src/caruca/`) | CLI |
 |---|-------|--------------|--------------------------|-----|
@@ -43,7 +43,7 @@ Entry point: `caruca = "caruca:main"` (pyproject) → **argparse** subparsers in
   by writing a temp file **in the CWD** and importing it; failures retried via
   `dspy.Suggest`/`Retry`/`assert_transform_module` — exactly the DSPy 2.x APIs removed in 3.x.
   The full retry mechanics (prompt layout, what the retry sends, and its dependence on the DSPy
-  version) are in [[caruca-v1-llm-retry-mechanics]].
+  version) are in [[caruca-v1-llm-retry-mechanics]] (in caruca_v2).
 - **Spec discovery**: `syntax_specs/__init__.py::get_syntax_spec` imports
   `caruca.syntax_specs.<cmd>` reflectively and reads attribute `<cmd>_syntax_spec`; spaces become
   underscores (`git commit` → `git_commit.py`). Its `path` param is a **dotted module path** (e.g.

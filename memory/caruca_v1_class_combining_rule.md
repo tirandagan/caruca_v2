@@ -53,7 +53,7 @@ were not in any document before 2026-10-10.
 **How to apply:** when a V1 or V2 PaSh annotation says "stateless", check which environment produced
 it before attributing harm. Keep per-environment labels (task 013, workstream W3a).
 
-Related: [[project-pash-downstream-study]], [[caruca-v1-pipeline-reference]],
+Related: [[project-pash-downstream-study]] (in caruca_v2), [[caruca-v1-pipeline-reference]],
 [[project-proposal-reviews-vision]].
 
 **Observed consequence (2026-11-11, task 021, Lima `caruca`, coreutils 9.4).** v1's split-mode trace of `sort`

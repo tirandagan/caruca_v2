@@ -7,7 +7,7 @@ metadata:
 
 Decided 2026-08-29 via a plan-mode review (`~/.claude/plans/review-our-progress-so-delightful-token.md`),
 in response to Tiran directly asking whether the plan would satisfy both mentors given the tension between
-Eiers' simplicity mandate ([[caruca-v2-baseline-scope]]) and his own wish to capture gaps
+Eiers' simplicity mandate ([[caruca-v2-baseline-scope]] (in caruca_v2)) and his own wish to capture gaps
 (`ai_docs/archive_2026-09_rebuild/analysis/evaluation_gaps.md`) and stay flexible for improving on v1.
 
 **The resolution is staging, not rescoping.** The 5 priority components in
@@ -27,7 +27,7 @@ this review) is more than Eiers asked for — building Secure Sandbox and Tool-A
 the core claim inverts the priority CLAUDE.md already states. But dropping them entirely would abandon
 Tiran's own gap-capturing vision. Staging gives Eiers a fast, genuinely simple Tier 0, and gives Greenberg
 a concrete, evidence-grounded (not speculative) Tier 1 extension path — strengthened by two things the
-original paper itself never measured, see [[caruca-paper-unmeasured-contributions]].
+original paper itself never measured, see [[caruca-paper-unmeasured-contributions]] (in caruca_v2).
 
 **How to apply:** when sequencing work or writing the upcoming `10_generate_build_order_worker.md` roadmap
 pass, Tier 0 is the literal build order (build and ship this first, end to end, before starting Tier 1).

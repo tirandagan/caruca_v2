@@ -8,7 +8,7 @@ metadata:
 **Greenberg's position, as Tiran relayed it on 2026-10-06:** Caruca v1 is not a PaSh-annotation
 generator. Its objective is the **overall syntax definition** of a command, and parallelization is at
 most a side topic. He keeps using **grep** as the example. Tiran had built the PaSh downstream study
-([[project-pash-downstream-study]]) on the parallelization reading. That work is valid as one consumer
+([[project-pash-downstream-study]] (in caruca_v2)) on the parallelization reading. That work is valid as one consumer
 test, but it is not v1's objective.
 
 **The answer Tiran's question needed** ("if not parallelization, what does v1's syntax and behaviour
@@ -32,7 +32,7 @@ https://claude.ai/artifact/3KyQ3VEiFq5o6VnrPzMrvC version 4:
   69 of 88 reference specifications come from parallelizers (PaSh 52, POSH 17), and 5 of the 8 derived
   properties serve them. Outside v1's own test generation and coverage study (`caruca oracle` over 666,468 real command lines), the grammar is shown in use only through 6 ShellCheck checks.
   Grammar accuracy means agreement with hand-written grammars (116/120 published, 78/116 by v1's own
-  tool, [[caruca-v1-stage1-baseline]]), and on grep the reference shares the LLM's gap. The
+  tool, [[caruca-v1-stage1-baseline]] (in caruca_v2)), and on grep the reference shares the LLM's gap. The
   cross-platform motivation is untested even though v1 holds the material
   ([[caruca-v1-cross-platform-assets]]).
 - Three v1 questions for Greenberg: (1) which family of tools v1 was built to serve, given the 69/88

@@ -38,7 +38,7 @@ Python. Verified in code, not taken from memory:
   cases, and 1,778 still keyed `pclass`, so it was committed untransformed.
 
 **Why:** task 012 already chose "pin modern PaSh, adapter emits Python"
-([[project-pash-downstream-study]]). This note records why the alternatives fail, so no one tries
+([[project-pash-downstream-study]] (in caruca_v2)). This note records why the alternatives fail, so no one tries
 feeding v1 JSON straight to an old PaSh.
 
 **How to apply:** for any v1 JSON to PaSh path, write a Python-emitting adapter. Old PaSh with

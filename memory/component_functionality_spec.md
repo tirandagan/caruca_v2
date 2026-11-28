@@ -22,10 +22,10 @@ ad hoc.
 overstates it — see [[caruca-v1-eval-tooling-notes]]. The paper's actual Q1 methodology is mostly
 execution-based (real PaSh/ShellCheck/Shseer suite reruns), not diff-based. Annotation-diff is a real,
 useful, but genuinely lighter and different check, now correctly labeled as such in
-`component_functionality.md`. True execution-based Q1 is deferred to [[caruca-v2-build-tiering]]'s Tier 1.
+`component_functionality.md`. True execution-based Q1 is deferred to [[caruca-v2-build-tiering]] (in caruca_v2)'s Tier 1.
 
 **Why:** avoids building two separate evaluation paths, and keeps the naive-LLM baseline genuinely
-"naive" (per Eiers, [[caruca-v2-baseline-scope]]) since it never has to synthesize a full annotation
+"naive" (per Eiers, [[caruca-v2-baseline-scope]] (in caruca_v2)) since it never has to synthesize a full annotation
 itself.
 
 **Dual-profile evaluation design (v1-faithful vs. v2-extended).** Initially proposed gating the extended

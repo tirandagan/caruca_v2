@@ -6,8 +6,8 @@ metadata:
 ---
 
 Established 2026-10-20 while analysing naive run 6 (binwalk), by reading v1's code at commit d80324073 and
-running it on the Mac (v1 `.venv`, Python 3.12.9). Related: [[project-naive-claude-code-arm]],
-[[caruca-v1-enumeration-redundancy]].
+running it on the Mac (v1 `.venv`, Python 3.12.9). Related: [[project-naive-claude-code-arm]] (in caruca-naive-llm),
+[[caruca-v1-enumeration-redundancy]] (in caruca_v2).
 
 - **`Integer` enumerates its whole range.** `ir/syntax.py:263-269`: `min: int = -1`, `max: int = 1`,
   `syntax()` returns `range(self.min, self.max + 1)`. So a grammar with `Integer(min=0, max=65535)` yields

@@ -33,7 +33,7 @@ extending v1's capabilities, rather than critiquing v1, matters most.
 resubmission is not the code engineering but finding the "gold nugget" that makes the paper
 interesting. Weigh proposed directions by whether they could be that result, not by how much
 engineering they demonstrate. Tiran's current candidate is "how to divide the work" as a
-downstream quality measure ([[pash-work-scheduling]]), pending Greenberg's answer.
+downstream quality measure ([[pash-work-scheduling]] (in caruca-naive-llm)), pending Greenberg's answer.
 
 **The paper's own reviews are not on file (checked 2026-10-13).** `ai_docs/docs/Caruca v1 submission
 reviews.md` is NSF's review of Greenberg's 2023 *grant proposal*, not of the paper, and Tiran is not

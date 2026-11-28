@@ -22,11 +22,11 @@ Task 009 removes it.
 - The clearance was given for **prompts**. Tiran didn't say whether it extends to v1's code
   and data in general (man pages, specs, fixtures). Keep reading those at runtime from
   `CARUCA_V1_ROOT` unless he extends it. Never put any v1 material in a public location
-  either way, per [[caruca-v2-project-overview]].
+  either way, per [[caruca-v2-project-overview]] (in caruca_v2).
 - The fidelity doc and the parity study still carry the old reasoning. Task 009 updates them.
   Until then, don't repeat the "cannot be copied" claim as current.
 
-Related: [[feedback-instrument-defect-vs-tuning]] (adopting v1's prompt is a recorded scope
+Related: [[feedback-instrument-defect-vs-tuning]] (in caruca_v2) (adopting v1's prompt is a recorded scope
 decision by Tiran, not tuning).
 
 **Shared copy (task 023, 2026-11-28):** this note is kept in both `caruca_v2/memory/` and `caruca-naive-llm/memory/`. The newer edit wins; copy it to the other repo. `memory/check_shared.sh` lists the shared files and diffs them against the sibling checkout.

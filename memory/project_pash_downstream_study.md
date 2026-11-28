@@ -47,7 +47,7 @@ design, and should not repeat the "conservatism is caused by the bound" claim wi
 trace-mode caveat.
 
 Related: [[caruca-v1-eval-tooling-notes]] (the corrected reading of the paper's PaSh 52/52),
-[[mac-lima-tracing-env]], [[project-experiment-program]], [[caruca-v1-macos-annotate-limitation]].
+[[mac-lima-tracing-env]], [[project-experiment-program]] (in caruca_v2), [[caruca-v1-macos-annotate-limitation]].
 
 **Cross-chunk ordering hazard (Tiran, 2026-09-22).** Tiran asked whether splitting a recursive
 delete could have one worker try to remove a directory another worker has not emptied yet. It

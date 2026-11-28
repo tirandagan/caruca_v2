@@ -45,4 +45,4 @@ formats as seams. Frame it to advisors as extending, not superseding.
 
 **How to apply:** when scoping any v2 pipeline work, check the design doc first; don't
 re-propose agent frameworks, prompt engineering, or "better" fixtures — those calls are
-made. See also [[caruca-v2-baseline-scope]] (the control's guardrail still binds task 001).
+made. See also [[caruca-v2-baseline-scope]] (in caruca_v2) (the control's guardrail still binds task 001).

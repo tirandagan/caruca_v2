@@ -45,7 +45,7 @@ output-hash comparison, ShellCheck's actual 2.2K-test suite rerun ("passing all 
 `component_functionality.md`) produces a real but genuinely different, lighter thing — labeled
 `annotation_diff` in the telemetry schema, not `q1_execution`. True per-consumer execution parity
 (matching the paper's 52/52-style numbers) is separate, heavier infrastructure, deferred to
-[[caruca-v2-build-tiering]]'s Tier 1.
+[[caruca-v2-build-tiering]] (in caruca_v2)'s Tier 1.
 
 **Correction (2026-09-22, re-read of the paper's §7.1 text + Tab. 1):** the "PaSh 52/52" is NOT the
 execution check. The scored 52 is a per-command *manual comparison* of Caruca's annotation against
