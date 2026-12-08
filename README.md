@@ -251,7 +251,6 @@ Two exclusions:
 | Path | Status |
 |---|---|
 | `ai_docs/refs/` — the Caruca white paper and other reference material | Third-party work under its own terms; included for reference, redistributed under no license granted here |
-| `.claude/skills/impeccable/` | Third-party software under its own terms |
 
 **Caruca v1 is not covered and is not relicensed by anything here.** It is a separate,
 private, unlicensed repository that this project reads at runtime and copies none of. Its

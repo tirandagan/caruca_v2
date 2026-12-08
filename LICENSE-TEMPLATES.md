@@ -29,8 +29,6 @@ Two things in the tree are **not** covered, because they are not this project's 
 - **Third-party reference material** under `ai_docs/refs/`, such as
   `caruca white paper.pdf`, remains under its own terms. It is included for reference and no
   license over it is granted here.
-- The `.claude/skills/impeccable/` skill is third-party software distributed under its own
-  terms.
 - The `.claude/skills/excalidraw-diagram/` skill is third-party software, copied from
   https://github.com/coleam00/excalidraw-diagram-skill (which declares no licence); no license
   over it is granted here and it is included only for this project's own use.

@@ -322,8 +322,8 @@ correctness comparison has to separate "better model" from "better method."
   other output*. Licensing is **PolyForm Noncommercial 1.0.0** (source-available, not OSI, not Creative
   Commons) — see `LICENSE-TEMPLATES.md` for scope and full text. That is the **repository-wide** license:
   it covers the research code (`src/`, `tests/`, `prompts/`, `scripts/`, `eval/`, `ai_docs/`) as well as the
-  templates and skills. The filename is historical; only `ai_docs/refs/` and `.claude/skills/impeccable/`
-  are excluded, as third-party work. Two rules when touching these files:
+  templates and skills. The filename is historical; only `ai_docs/refs/`
+  is excluded, as third-party work. Two rules when touching these files:
   - **Never strip the notice**, and keep it immediately after the YAML frontmatter (or at the very top when
     there is none). In `.claude/commands/*.md` the frontmatter `description:` must stay, or the slash
     command advertises the HTML comment as its description.
